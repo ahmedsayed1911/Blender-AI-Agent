@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node / frontend
+node_modules/
+web_studio/node_modules/
+web_viewer/node_modules/
+web_studio/dist/
+web_viewer/dist/
+dist/
+build/
+coverage/
+
+# Runtime data
+artifacts/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+tmp/
+.temp/
+
+# Blender autosaves / caches
+*.blend1
+*.blend2
+*.blend@
+*.blend~
+blender_cache/
+
+# Local model weights / checkpoints
+models/
+weights/
+checkpoints/
+.ollama/
+ollama_models/
+*.gguf
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Agent/local-workspace state
+.agents/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

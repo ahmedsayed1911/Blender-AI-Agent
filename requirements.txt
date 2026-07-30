@@ -1,0 +1,22 @@
+# Blender AI Agent — Python dependencies
+#
+# The Blender add-on (milestone 1) runs inside Blender's embedded Python
+# and does not require these packages. Install them for the monorepo
+# tests, MCP server scaffolding, and future Ollama integration.
+
+# --- External Milestone 2 runtime (never installed inside Blender) ---
+mcp>=1.2.0
+# FastMCP may ship as part of `mcp` or as a standalone package depending
+# on version; both are listed so pip can resolve either layout.
+fastmcp>=0.4.0
+
+# Ollama is accessed through its local HTTP API; no Ollama Python SDK needed.
+httpx>=0.28.0
+# External DesignPlan schema validation (not installed in Blender).
+jsonschema>=4.20.0
+# Local Milestone 8 web API (external process; never installed in Blender).
+fastapi>=0.116.0
+uvicorn>=0.35.0
+
+# --- Development / tests ---
+pytest>=8.0.0
