@@ -233,4 +233,14 @@ This is an active experimental project. The repository currently demonstrates an
 
 ## License
 
-No open-source license has been selected yet. Add a `LICENSE` before treating the repository as an open-source distribution.
+[GNU General Public License v3.0](LICENSE).
+
+`blender_addon/` imports `bpy` and registers through `bl_info`, which makes it
+a Blender add-on rather than an independent program. Blender is GPL-licensed
+and the Blender Foundation treats add-ons that import `bpy` as needing to be
+GPL-compatible, so the repository is released under GPL-3.0 to stay clearly
+within those terms.
+
+Third-party components keep their own licences and none are vendored here:
+Blender (GPL), Ollama and the Qwen models it serves, FastAPI, React, and
+Three.js.
